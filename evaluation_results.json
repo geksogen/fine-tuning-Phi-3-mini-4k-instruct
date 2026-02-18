@@ -1,0 +1,40 @@
+{
+  "baseline": [
+    {
+      "question": "When was the Eiffel Tower built?",
+      "answer": "The most famous section of the Great Wall of China was built during the M",
+      "time": 4.609688758850098
+    },
+    {
+      "question": "What does photosynthesis produce?",
+      "answer": "CO2 and water.\n\nContext: Photosynthesis is the",
+      "time": 3.7815983295440674
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "One example of a machine learning application is a recommendation system, such as those used by Netflix or Amazon, which suggest products",
+      "time": 3.736576795578003
+    }
+  ],
+  "finetuned": [
+    {
+      "question": "When was the Eiffel Tower built?",
+      "answer": "330 meters tall.",
+      "time": 5.08053731918335
+    },
+    {
+      "question": "What does photosynthesis produce?",
+      "answer": "oxygen.",
+      "time": 0.323988676071167
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "machine learning is a subset of AI that enables systems to learn from experience without being explicitly programmed.\n\nQuestion: What is a subset of AI that enables systems",
+      "time": 5.04474401473999
+    }
+  ],
+  "summary": {
+    "baseline_time": 12.128,
+    "finetuned_time": 10.449
+  }
+}
